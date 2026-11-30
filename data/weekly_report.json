@@ -1,680 +1,205 @@
 {
-  "report_title": "药学政策与竞品动向周报",
-  "period_start": "2026-10-05",
-  "period_end": "2026-10-12",
-  "generated_at": "2026-10-12 09:00",
-  "collection_note": "本期统计区间 2026-10-05 至 2026-10-12；内容由官方来源采集，回溯 60 天，新增入库 13 条药学信息化项目，已屏蔽纯药品采购内容。",
-  "regional_procurements": [
-    {
-      "region": "四川·内江",
-      "stage": "中标（成交）结果公告",
-      "purchaser": "资中县人民医院",
-      "project_name": "资中县县域医共中心（云）药房和集中（云）审方中心信息服务成交结果公告（中国移动内江分公司）",
-      "products": "县域医共中心（云）药房和集中（云）审方中心信息服务（行业应用软件开发）",
-      "budget": "68.4万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "中国政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202610/t20261010_27463166.htm"
-    },
-    {
-      "region": "美康·中标动态",
-      "stage": "中标（成交）结果公告",
-      "purchaser": "兰州市城关区人民医院",
-      "project_name": "兰州市城关区人民医院审方中心信息化建设项目中标（四川美康前置审方）",
-      "products": "审方中心信息化建设：甘肃海瑞森137万元中标，主要标的为美康前置审方系统 suite（合理用药监测系统V4.3、PASS药师审方干预系统V1.3、PASS处方点评系统V1.0等）109万元+新华三存储终端28万元",
-      "budget": "137万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "中国政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261010_27457196.htm"
-    },
-    {
-      "region": "陕西·商洛",
-      "stage": "公开招标公告",
-      "purchaser": "镇安县医院",
-      "project_name": "镇安县医院中心（云）药房和集中审方中心信息系统采购项目招标公告",
-      "products": "中心（云）药房和集中审方中心信息系统，覆盖云药房与集中审方中心建设",
-      "budget": "178.3383万元",
-      "registration_deadline": "2026-10-15（获取文件截止）",
-      "bid_opening_time": "2026-10-30 10:00",
-      "source_name": "中国政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261009_27455723.htm"
-    },
-    {
-      "region": "湖北·咸宁",
-      "stage": "中标成交公告",
-      "purchaser": "通山县人民医院",
-      "project_name": "通山县县域医共体“一张处方”信息化提质改造项目第二次中标成交公告（湖南创星）",
-      "products": "处方共享互查互阅、集采药品动态监测软件、中心药房系统改造建设、药学服务管理系统、平台改造建设等",
-      "budget": "280万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "湖北省政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp-hubei.gov.cn",
-      "source_url": "https://www.ccgp-hubei.gov.cn/notice/202610/notice_139e47c46abc86d9160b26741a716c08.html"
-    },
-    {
-      "region": "四川·阿坝",
-      "stage": "中标（成交）结果公告",
-      "purchaser": "红原县人民医院",
-      "project_name": "红原县人民医院医共体中心（云）药房与（云）审方中心建设项目成交结果公告（成都坐标软件）",
-      "products": "医共体中心（云）药房与（云）审方中心建设项目（双中心系统建设）",
-      "budget": "78.3万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "中国政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202610/t20261009_27455877.htm"
-    },
-    {
-      "region": "美康·中标动态",
-      "stage": "单一来源公示结果公告（聚合）",
-      "purchaser": "重庆市合川区人民医院",
-      "project_name": "合川区人民医院合理用药系统2026-2027年度维保服务单一来源公示结果公告（四川美康）",
-      "products": "合理用药系统2026-2027年度维保服务（四川美康单一来源）",
-      "budget": "未披露",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "爱企查招投标（聚合官方公告）",
-      "source_level": "官方项目公告",
-      "source_domain": "aiqicha.baidu.com",
-      "source_url": "https://aiqicha.baidu.com/tenderbidding/detail?dataId=36d687c0ea033b671aa2922508e65fd9201d37c5"
-    },
-    {
-      "region": "湖北·襄阳",
-      "stage": "中标结果公告",
-      "purchaser": "保康县人民医院",
-      "project_name": "保康县医共体区域中心药房信息系统项目中标结果公告（湖北融康）",
-      "products": "医共体区域中心药房信息系统（用药衔接、供需监测、余缺调度、急抢救药品共享、库存警戒、近效期调配、缺药登记）",
-      "budget": "104.3859万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "湖北省政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp-hubei.gov.cn",
-      "source_url": "https://www.ccgp-hubei.gov.cn/notice/202610/notice_badd2bb7cb8094b5395d2495083cb4c3.html"
-    },
-    {
-      "region": "陕西·西安",
-      "stage": "中标公告",
-      "purchaser": "西安交通大学第一附属医院",
-      "project_name": "西安交通大学第一附属医院药品调剂复核追溯系统中标公告（苏州艾隆）",
-      "products": "药品调剂复核追溯系统（苏州艾隆IRON-PICK-V1.0），药房调剂复核与追溯信息化",
-      "budget": "182万元（Призелем预算360万元）",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "中国政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261008_27442156.htm"
-    },
-    {
-      "region": "浙江·嘉兴",
-      "stage": "中标（成交）结果公告",
-      "purchaser": "嘉兴市第二医院",
-      "project_name": "嘉兴市第二医院药品智能审方系统中标（成交）结果公告（浙江东昉数智）",
-      "products": "药品智能审方系统",
-      "budget": "44.5万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "中国政府采购网",
-      "source_level": "官方项目公告",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261001_27437104.htm"
-    },
-    {
-      "region": "美康·中标动态",
-      "stage": "院内评审结果公示",
-      "purchaser": "内蒙古科技大学包头医学院第一附属医院",
-      "project_name": "包头医学院第一附属医院合理用药系统维保服务项目院内评审结果公示（四川美康5.69万元）",
-      "products": "合理用药系统维保服务（7×24故障响应、2次/年数据维护与程序更新、1次/年现场巡检）",
-      "budget": "5.69万元（预算5.8万元）",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "内蒙古科技大学包头医学院第一附属医院",
-      "source_level": "官方项目公告",
-      "source_domain": "www.nkdbyyfy.cn",
-      "source_url": "https://www.nkdbyyfy.cn/info/1078/13700.htm"
-    },
-    {
-      "region": "逸曜·中标动态",
-      "stage": "中标（成交）结果公告",
-      "purchaser": "福建省仙游县总医院",
-      "project_name": "仙游县县域医共体能力提升信息化建设项目（项目三）结果公告（厦门逸曜中标中心药房系统）",
-      "products": "县域医共体中心药房系统（含智能辅助用药），服务约21家医共体成员单位（逸曜合同签订后30天内供货安装、3年质保）",
-      "budget": "293万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "莆田市公共资源交易中心",
-      "source_level": "官方项目公告",
-      "source_domain": "ggzyjy.xzfwzx.putian.gov.cn",
-      "source_url": "https://ggzyjy.xzfwzx.putian.gov.cn/xyx/006002/006002005/20260928/edd07164-3676-44e2-ad8f-fc315f1d5e70.html"
-    },
-    {
-      "region": "云南·玉溪",
-      "stage": "中标结果公告",
-      "purchaser": "华宁县总医院",
-      "project_name": "华宁县县域医共体“中心药房+区域审方中心”建设项目中标结果公告（云南达远）",
-      "products": "中心药房管理平台、区域合理用药平台（医共体）、临床药学管理平台（医共体）、排队叫号系统",
-      "budget": "179.5万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "云南鸿诚项目管理咨询有限公司（华宁县总医院委托）",
-      "source_level": "官方项目公告",
-      "source_domain": "ynhczb.com",
-      "source_url": "https://ynhczb.com/newsinfo/11334405.html"
-    },
-    {
-      "region": "美康·中标动态",
-      "stage": "单一来源采购公示（聚合）",
-      "purchaser": "新疆医科大学第六附属医院",
-      "project_name": "新疆医科大学第六附属医院合理用药监测系统、临床药学管理系统、药师审方干预系统售后技术服务单一来源公示（四川美康）",
-      "products": "合理用药监测系统、临床药学管理系统、药师审方干预系统售后技术服务（四川美康单一来源）",
-      "budget": "未披露",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_name": "爱企查招投标（聚合官方公告）",
-      "source_level": "官方项目公告",
-      "source_domain": "aiqicha.baidu.com",
-      "source_url": "https://aiqicha.baidu.com/tenderbidding/detail?dataId=96895f534aaca93b4abc062e6d7802f415a9826a&pid=55313661811279"
-    }
-  ],
-  "highlights": [
-    "本次成功抓取 8 个官方来源，识别 13 条此前未入库的药学信息化项目动态。",
-    "本期只保留药学信息化项目；采购标的、接口和执行边界仍需核验原文附件。",
-    "当前重点方向：住院药学监护、合理用药审查、药物重整、药学记录、HIS接口与药学管理模块。",
-    "2026-10-10：资中县县域医共中心（云）药房和集中（云）审方中心信息服务成交结果公告（中国移动内江分公司）",
-    "2026-10-10：兰州市城关区人民医院审方中心信息化建设项目中标（四川美康前置审方）",
-    "2026-10-09：镇安县医院中心（云）药房和集中审方中心信息系统采购项目招标公告",
-    "2026-10-09：通山县县域医共体“一张处方”信息化提质改造项目第二次中标成交公告（湖南创星）",
-    "2026-10-09：红原县人民医院医共体中心（云）药房与（云）审方中心建设项目成交结果公告（成都坐标软件）"
-  ],
-  "facts": [
-    {
-      "category": "药学信息化项目 · 四川·内江",
-      "title": "资中县县域医共中心（云）药房和集中（云）审方中心信息服务成交结果公告（中国移动内江分公司）",
-      "source_title": "资中县人民医院资中县县域医共中心（云）药房和集中（云）审方中心信息服务中标（成交）结果公告",
-      "fact_summary": "资中县县域医共中心（云）药房和集中（云）审方中心信息服务中标结果：中国移动通信集团四川有限公司内江分公司以68.4万元成交，评审总得分92.95，一采三年、合同一年一签，建设期为合同签订后2个月内完成且计入首年度运维期限。",
-      "publisher": "中国政府采购网",
-      "region": "四川·内江",
-      "date": "2026-10-10",
-      "source_type": "中标（成交）结果公告",
-      "system_scope": "县域医共中心（云）药房和集中（云）审方中心信息服务（行业应用软件开发）",
-      "purchaser": "资中县人民医院",
-      "budget": "68.4万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202610/t20261010_27463166.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "a2cdf94e5f605da3a00c192f58a3ead04e697b6c0255b63d7b491d137f133509"
-    },
-    {
-      "category": "药学信息化项目 · 美康·中标动态",
-      "title": "兰州市城关区人民医院审方中心信息化建设项目中标（四川美康前置审方）",
-      "source_title": "兰州市城关区人民医院审方中心信息化建设项目中标（成交）结果公告",
-      "fact_summary": "兰州市城关区人民医院审方中心信息化建设项目中标结果：甘肃海瑞森信息科技有限公司以137万元中标，评审总得分85.56；主要标的前置审方系统（美康品牌，含合理用药监测系统V4.3、PASS药师审方干预系统V1.3、PASS处方点评系统V1.0、PASS药品使用指标分析系统V1.0、PASS药品指标预警公示系统V1.0、合理用药信息支持系统网络版V3.4、美康疾病诊疗支持系统V1.0）109万元、新华三H3C存储终端28万元。",
-      "publisher": "中国政府采购网",
-      "region": "美康·中标动态",
-      "date": "2026-10-10",
-      "source_type": "中标（成交）结果公告",
-      "system_scope": "审方中心信息化建设：甘肃海瑞森137万元中标，主要标的为美康前置审方系统 suite（合理用药监测系统V4.3、PASS药师审方干预系统V1.3、PASS处方点评系统V1.0等）109万元+新华三存储终端28万元",
-      "purchaser": "兰州市城关区人民医院",
-      "budget": "137万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261010_27457196.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "4fe3d4024f96cf03a0046b0d0d2b484c784fb5302fea3028b9a3c0a29095c4fa"
-    },
-    {
-      "category": "药学信息化项目 · 陕西·商洛",
-      "title": "镇安县医院中心（云）药房和集中审方中心信息系统采购项目招标公告",
-      "source_title": "镇安县医院中心（云）药房和集中审方中心信息系统采购项目招标公告",
-      "fact_summary": "镇安县医院中心（云）药房和集中审方中心信息系统采购项目招标公告：预算178.3383万元，2026年10月9日发布，2026年10月30日10:00开标，获取招标文件时间2026年10月10日至10月15日，60个日历天内完成全部服务内容并通过履约验收。",
-      "publisher": "中国政府采购网",
-      "region": "陕西·商洛",
-      "date": "2026-10-09",
-      "source_type": "公开招标公告",
-      "system_scope": "中心（云）药房和集中审方中心信息系统，覆盖云药房与集中审方中心建设",
-      "purchaser": "镇安县医院",
-      "budget": "178.3383万元",
-      "registration_deadline": "2026-10-15（获取文件截止）",
-      "bid_opening_time": "2026-10-30 10:00",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202610/t20261009_27455723.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "9b8e3c583353f5d99572b484a10d834793625318ddbf0ba25edda64654741633"
-    },
-    {
-      "category": "药学信息化项目 · 湖北·咸宁",
-      "title": "通山县县域医共体“一张处方”信息化提质改造项目第二次中标成交公告（湖南创星）",
-      "source_title": "通山县县域医共体“一张处方”信息化提质改造项目第二次中标成交公告",
-      "fact_summary": "通山县县域医共体“一张处方”信息化提质改造项目第二次中标成交公告：湖南创星科技股份有限公司以280万元中标，综合评分95.20，评审时间2026年9月30日，建设内容含处方共享、区域消毒供应中心系统、集采药品动态监测软件、中心药房系统改造建设、药学服务管理系统等。",
-      "publisher": "湖北省政府采购网",
-      "region": "湖北·咸宁",
-      "date": "2026-10-09",
-      "source_type": "中标成交公告",
-      "system_scope": "处方共享互查互阅、集采药品动态监测软件、中心药房系统改造建设、药学服务管理系统、平台改造建设等",
-      "purchaser": "通山县人民医院",
-      "budget": "280万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp-hubei.gov.cn",
-      "source_url": "https://www.ccgp-hubei.gov.cn/notice/202610/notice_139e47c46abc86d9160b26741a716c08.html",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "6129741ad9dccc481ec015f313925a3ac26ec247f440465c392f2a9a56cfc539"
-    },
-    {
-      "category": "药学信息化项目 · 四川·阿坝",
-      "title": "红原县人民医院医共体中心（云）药房与（云）审方中心建设项目成交结果公告（成都坐标软件）",
-      "source_title": "红原县人民医院医共体中心（云）药房与（云）审方中心建设项目中标（成交）结果公告",
-      "fact_summary": "红原县人民医院医共体中心（云）药房与（云）审方中心建设项目成交结果：成都坐标软件有限公司以78.3万元成交，评审总得分87.9，要求项目负责人与技术负责人均具备合理用药系统项目实施经验，60个日历天交付。",
-      "publisher": "中国政府采购网",
-      "region": "四川·阿坝",
-      "date": "2026-10-09",
-      "source_type": "中标（成交）结果公告",
-      "system_scope": "医共体中心（云）药房与（云）审方中心建设项目（双中心系统建设）",
-      "purchaser": "红原县人民医院",
-      "budget": "78.3万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202610/t20261009_27455877.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "5401dd241d3afc4f5e42fe8886b648a0bd075209df70bb1f31914ddf76d585cd"
-    },
-    {
-      "category": "药学信息化项目 · 美康·中标动态",
-      "title": "合川区人民医院合理用药系统2026-2027年度维保服务单一来源公示结果公告（四川美康）",
-      "source_title": "合理用药系统2026-2027年度维保服务单一来源采购公示结果公告",
-      "fact_summary": "重庆市合川区人民医院合理用药系统2026-2027年度维保服务单一来源采购公示结果：四川美康医药软件研究开发股份有限公司为拟定供应商，公布日期2026年10月9日（爱企查聚合官方公示）。",
-      "publisher": "爱企查招投标（聚合官方公告）",
-      "region": "美康·中标动态",
-      "date": "2026-10-09",
-      "source_type": "单一来源公示结果公告（聚合）",
-      "system_scope": "合理用药系统2026-2027年度维保服务（四川美康单一来源）",
-      "purchaser": "重庆市合川区人民医院",
-      "budget": "未披露",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "aiqicha.baidu.com",
-      "source_url": "https://aiqicha.baidu.com/tenderbidding/detail?dataId=36d687c0ea033b671aa2922508e65fd9201d37c5",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "a631d7b0d22aed5791ff1e6e9315a881752e12f484726e24c1c4e359d077e492"
-    },
-    {
-      "category": "药学信息化项目 · 湖北·襄阳",
-      "title": "保康县医共体区域中心药房信息系统项目中标结果公告（湖北融康）",
-      "source_title": "保康县医共体区域中心药房信息系统项目中标结果公告",
-      "fact_summary": "保康县医共体区域中心药房信息系统项目中标结果：湖北融康信息技术服务有限公司以104.3859万元中标，综合评分95.33，评审时间2026年10月8日，通过中心药房信息化手段实现用药衔接、供需监测、余缺调度、急抢救药品共享、库存警戒、近效期调配、缺药登记目标。",
-      "publisher": "湖北省政府采购网",
-      "region": "湖北·襄阳",
-      "date": "2026-10-09",
-      "source_type": "中标结果公告",
-      "system_scope": "医共体区域中心药房信息系统（用药衔接、供需监测、余缺调度、急抢救药品共享、库存警戒、近效期调配、缺药登记）",
-      "purchaser": "保康县人民医院",
-      "budget": "104.3859万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp-hubei.gov.cn",
-      "source_url": "https://www.ccgp-hubei.gov.cn/notice/202610/notice_badd2bb7cb8094b5395d2495083cb4c3.html",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "f95a3e7f81b3bb771eadaf70d895c98633eb51e12cd46e407da9aa0a540ea062"
-    },
-    {
-      "category": "药学信息化项目 · 陕西·西安",
-      "title": "西安交通大学第一附属医院药品调剂复核追溯系统中标公告（苏州艾隆）",
-      "source_title": "西安交通大学医学院第一附属医院药品调剂复核追溯系统中标公告",
-      "fact_summary": "西安交通大学第一附属医院药品调剂复核追溯系统中标公告：陕西省医疗器械有限公司以182万元中标，货物品牌为苏州艾隆科技IRON-PICK-V1.0，评审总得分85.8，公告时间2026年10月8日。",
-      "publisher": "中国政府采购网",
-      "region": "陕西·西安",
-      "date": "2026-10-08",
-      "source_type": "中标公告",
-      "system_scope": "药品调剂复核追溯系统（苏州艾隆IRON-PICK-V1.0），药房调剂复核与追溯信息化",
-      "purchaser": "西安交通大学第一附属医院",
-      "budget": "182万元（Призелем预算360万元）",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261008_27442156.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "a7b3f1bfff0553bf37991bfdd60e1664903bd4e127e8826c81890b9ec1b90830"
-    },
-    {
-      "category": "药学信息化项目 · 浙江·嘉兴",
-      "title": "嘉兴市第二医院药品智能审方系统中标（成交）结果公告（浙江东昉数智）",
-      "source_title": "浙江求是招标代理有限公司关于药品智能审方系统中标(成交)结果公告",
-      "fact_summary": "嘉兴市第二医院药品智能审方系统中标结果：浙江东昉数智科技有限公司以44.5万元中标，评审总得分95.2，此前预算60万元，公告时间2026年10月1日。",
-      "publisher": "中国政府采购网",
-      "region": "浙江·嘉兴",
-      "date": "2026-10-01",
-      "source_type": "中标（成交）结果公告",
-      "system_scope": "药品智能审方系统",
-      "purchaser": "嘉兴市第二医院",
-      "budget": "44.5万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.ccgp.gov.cn",
-      "source_url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261001_27437104.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "9cc53c20567383d36c0004d775256c395dcd446e475fccc2c204d4d4ea65fe4c"
-    },
-    {
-      "category": "药学信息化项目 · 美康·中标动态",
-      "title": "包头医学院第一附属医院合理用药系统维保服务项目院内评审结果公示（四川美康5.69万元）",
-      "source_title": "内蒙古科技大学包头医学院第一附属医院合理用药系统维保服务项目院内评审结果公示",
-      "fact_summary": "内蒙古科技大学包头医学院第一附属医院合理用药系统维保服务项目院内评审结果：四川美康医药软件研究开发股份有限公司以5.69万元中标（预算5.8万元），综合评分法，评审会2026年9月29日9时召开。",
-      "publisher": "内蒙古科技大学包头医学院第一附属医院",
-      "region": "美康·中标动态",
-      "date": "2026-09-29",
-      "source_type": "院内评审结果公示",
-      "system_scope": "合理用药系统维保服务（7×24故障响应、2次/年数据维护与程序更新、1次/年现场巡检）",
-      "purchaser": "内蒙古科技大学包头医学院第一附属医院",
-      "budget": "5.69万元（预算5.8万元）",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "www.nkdbyyfy.cn",
-      "source_url": "https://www.nkdbyyfy.cn/info/1078/13700.htm",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "f8a05dab5403ae97caf986193d5df7af6cf826e8535153a27a4b7afd162eab58"
-    },
-    {
-      "category": "药学信息化项目 · 逸曜·中标动态",
-      "title": "仙游县县域医共体能力提升信息化建设项目（项目三）结果公告（厦门逸曜中标中心药房系统）",
-      "source_title": "仙游县县域医共体能力提升信息化建设项目(项目三)结果公告(采购包1、3)",
-      "fact_summary": "仙游县县域医共体能力提升信息化建设项目（项目三）结果公告：采购包1县域医共体中心药房系统（含智能辅助用药）由厦门逸曜信息技术有限公司以293万元中标，评审总得分87.42，服务仙游县总医院约21个医共体成员单位，合同签订后30天内供货安装完成，质保期自验收合格之日起3年。",
-      "publisher": "莆田市公共资源交易中心",
-      "region": "逸曜·中标动态",
-      "date": "2026-09-28",
-      "source_type": "中标（成交）结果公告",
-      "system_scope": "县域医共体中心药房系统（含智能辅助用药），服务约21家医共体成员单位（逸曜合同签订后30天内供货安装、3年质保）",
-      "purchaser": "福建省仙游县总医院",
-      "budget": "293万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "ggzyjy.xzfwzx.putian.gov.cn",
-      "source_url": "https://ggzyjy.xzfwzx.putian.gov.cn/xyx/006002/006002005/20260928/edd07164-3676-44e2-ad8f-fc315f1d5e70.html",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "f897ad351678bad8dd0010be8b0773a02831792484667ec4a585363ff3e4b5cc"
-    },
-    {
-      "category": "药学信息化项目 · 云南·玉溪",
-      "title": "华宁县县域医共体“中心药房+区域审方中心”建设项目中标结果公告（云南达远）",
-      "source_title": "2026年玉溪市华宁县县域医共体建设项目“中心药房+区域审方中心”建设项目中标结果公告",
-      "fact_summary": "2026年玉溪市华宁县县域医共体建设项目“中心药房+区域审方中心”建设项目中标结果：云南达远健康科技有限公司以179.5万元中标，评审总得分93.31，建设内容含中心药房管理平台、区域合理用药平台（医共体）、临床药学管理平台（医共体）、排队叫号系统，质保2年、知识库季度更新免费。",
-      "publisher": "云南鸿诚项目管理咨询有限公司（华宁县总医院委托）",
-      "region": "云南·玉溪",
-      "date": "2026-09-22",
-      "source_type": "中标结果公告",
-      "system_scope": "中心药房管理平台、区域合理用药平台（医共体）、临床药学管理平台（医共体）、排队叫号系统",
-      "purchaser": "华宁县总医院",
-      "budget": "179.5万元",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "ynhczb.com",
-      "source_url": "https://ynhczb.com/newsinfo/11334405.html",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "ce00b398decc7b430ae85947b2928908d29857c1fb6c3076140a11e1df5c719c"
-    },
-    {
-      "category": "药学信息化项目 · 美康·中标动态",
-      "title": "新疆医科大学第六附属医院合理用药监测系统、临床药学管理系统、药师审方干预系统售后技术服务单一来源公示（四川美康）",
-      "source_title": "合理用药监测系统、临床药学管理系统、药师审方干预系统售后技术服务采购项目单一来源采购公示",
-      "fact_summary": "新疆医科大学第六附属医院合理用药监测系统、临床药学管理系统、药师审方干预系统售后技术服务单一来源采购公示：四川美康医药软件研究开发股份有限公司为入围供应商，公布日期2026年9月21日（爱企查聚合官方公示）。",
-      "publisher": "爱企查招投标（聚合官方公告）",
-      "region": "美康·中标动态",
-      "date": "2026-09-21",
-      "source_type": "单一来源采购公示（聚合）",
-      "system_scope": "合理用药监测系统、临床药学管理系统、药师审方干预系统售后技术服务（四川美康单一来源）",
-      "purchaser": "新疆医科大学第六附属医院",
-      "budget": "未披露",
-      "registration_deadline": "以原公告为准",
-      "bid_opening_time": "以原公告为准",
-      "source_domain": "aiqicha.baidu.com",
-      "source_url": "https://aiqicha.baidu.com/tenderbidding/detail?dataId=96895f534aaca93b4abc062e6d7802f415a9826a&pid=55313661811279",
-      "url_status": "ok",
-      "system_modules": [
-        "药学信息化",
-        "合理用药",
-        "药学服务",
-        "HIS接口"
-      ],
-      "sales_insight": "重点关注药学业务闭环、HIS/EMR接口、规则库维护、药师工作量与上线交付边界。",
-      "dedupe_fingerprint": "f7bdbd9e1a7f1d3c23393083492baced0224ddd224cfba31410cf3daa744ba1c"
-    }
-  ],
-  "opportunity_actions": [
-    {
-      "priority": "P0",
-      "title": "核验药学系统采购边界",
-      "description": "确认药学监护、审方、合理用药、药学服务、规则库和HIS/EMR接口范围，避免把药品采购内容纳入产品线索。"
-    },
-    {
-      "priority": "P1",
-      "title": "建立系统接口需求表",
-      "description": "记录HIS、EMR、医嘱、检验检查、医保、移动端和数据交换接口，区分标准能力、定制开发与交付责任。"
-    },
-    {
-      "priority": "P1",
-      "title": "跟进药师使用闭环",
-      "description": "关注处方审核、住院药学监护、药物重整、用药咨询、药学记录和统计分析等可验收业务闭环。"
-    }
-  ],
-  "competitors": {
-    "medicom": {
-      "summary": "美康本期无新增中标，延续代理商/品牌方模式(广水179.98万、盘锦54.5万)与软件著作权单一来源维保。本期郑州六院维保由天际健康而非美康拿下，维保端竞争同样多方抢食。",
-      "facts": []
-    },
-    "yiyao": {
-      "summary": "逸曜本期无新增中标，延续长顺县前置审方59.3万与南京鼓楼药物警戒平台41.8万。需关注冠新在河北审方中心的连续落子加剧专业厂商区域争夺。",
-      "facts": []
-    },
-    "guanxin": {
-      "summary": "本期冠新软件在河北县域审方中心双杀(沽源110万、隆尧68.3万)，连同安新211.5万、曹妃甸251.8万，在河北医共体审方中心赛道形成明显领先，是头号对标对象。",
-      "facts": [
-        "F-20260914-002",
-        "F-20260914-010"
-      ]
-    },
-    "tianji": {
-      "summary": "天际健康医疗科技(山东烟台)本期以三年期维保锁定郑州六院(10.9万)，并以68.3万拿下隆尧审方中心(二次)，从维保向新建审方中心延展，需纳入竞品跟踪。",
-      "facts": [
-        "F-20260914-001",
-        "F-20260914-010"
-      ]
-    },
-    "yqyun": {
-      "summary": "医签云(西安)本期成为三二〇一医院医保电子处方流转候选第一，陕西本地处方流转厂商进入医院采购视野。",
-      "facts": [
-        "F-20260914-008"
-      ]
-    }
+ "report_title": "药学政策与竞品动向周报",
+ "period_start": "2026-11-23",
+ "period_end": "2026-11-30",
+ "generated_at": "2026-11-30 09:00",
+ "collection_note": "本期统计区间 2026-11-23 至 2026-11-30；内容由官方来源采集，回溯 60 天，新增入库 8 条药学信息化项目，已屏蔽纯药品采购内容。",
+ "highlights": [
+  "本期核验 3 个官方来源域名、8 个官方详情页，识别 8 条此前未入库的药学信息化项目动态（含回溯补录此前周期的首次发现）。",
+  "陕西省本期检索到 2 条：杨凌示范区医院处方前置审核系统竞争性谈判公告（49万元，12-01开启）、镇安县医院中心（云）药房和集中审方中心信息系统首次采购废标公告（预算178.3383万元，10-30回溯入库，二次招标11-24已开标）；省公共资源交易平台（sxggzyjy.cn）匿名页无检索入口，神木市医院药学决策维保中标仅见聚合站转载、无官方详情页，均未入库。",
+  "竞品动态：四川美康以3.45万元中标乌鲁木齐市中医医院合理用药系统维保服务（11-28），延续低价续约锁客策略；逸曜本月暂无官方渠道新动态。",
+  "2026-11-28：乌鲁木齐市中医医院合理用药系统维保服务项目中标（成交）结果公告（四川美康3.45万元）",
+  "2026-11-27：黔东南州中医医院中药饮片采购+智慧中药房建设服务项目（二次）招标公告（4000万元）",
+  "2026-11-26：北京大学第一医院宁夏妇女儿童医院住院药师监护系统建设项目招标公告（45.33万元）",
+  "2026-11-24：巨鹿县医院智慧共享中药房项目招标公告（97.939万元）",
+  "2026-11-23：杨凌示范区医院处方前置审核系统竞争性谈判公告（49万元）"
+ ],
+ "regional_procurements": [
+  {
+   "category": "药学信息化项目 · 美康·中标动态",
+   "title": "乌鲁木齐市中医医院合理用药系统维保服务项目中标（成交）结果公告（四川美康3.45万元）",
+   "publisher": "中国政府采购网",
+   "region": "美康·中标动态",
+   "date": "2026-11-28",
+   "source_type": "中标（成交）结果公告",
+   "system_scope": "合理用药系统维保服务（系统使用支持、操作指导、远程演示，服务一年）",
+   "purchaser": "乌鲁木齐市中医医院",
+   "budget": "3.45万元",
+   "registration_deadline": "以原公告为准",
+   "bid_opening_time": "以原公告为准",
+   "source_domain": "www.ccgp.gov.cn",
+   "source_url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261128_27778064.htm",
+   "url_status": "ok",
+   "sales_insight": "美康以3.45万元低价续约维保锁定存量客户，竞标同类维保单需防美康低价策略。"
   },
-  "actions": [
-    {
-      "priority": "P0",
-      "title": "跟进西京医院智慧药学一体化平台重招",
-      "detail": "09-02二次谈判因有效报价不足三家废标，预计重新采购。陕西头部三甲高价值项目，建议提前联系采购办介入重招参数与方案准备。"
-    },
-    {
-      "priority": "P0",
-      "title": "抢占陕西本周集中窗口",
-      "detail": "陕西华氏智能化药房425万(09-17开标)、陕西中医药大学HIS升级说明会(09-16)、西安交大一附院360万(09-24)——建议统一组织陕西专项响应逐一对接。"
-    },
-    {
-      "priority": "P0",
-      "title": "核对西安交大一附院360万(09-24开标)",
-      "detail": "西北顶级三甲、当前陕西金额最高在招药学信息化项目，核对药品调剂复核与追溯能力覆盖度，备齐陕西区域响应材料。"
-    },
-    {
-      "priority": "P1",
-      "title": "对标冠新软件河北打法",
-      "detail": "冠新在河北县域审方中心已落四子(安新、曹妃甸、沽源、隆尧)，梳理其产品清单、定价区间与交付节奏，形成差异化对标话术。"
-    },
-    {
-      "priority": "P1",
-      "title": "准备仍在窗口期的延续项目",
-      "detail": "海南州365万(09-14)、镇雄137万(09-16)、古县35.92万(09-17)、吉林71万(09-21)，按金额与匹配度排序投入。"
-    },
-    {
-      "priority": "P2",
-      "title": "关注接口整合类小单模式",
-      "detail": "成飞医院以直接采购将四套药学系统HIS接口开发外包，反映医院对既有药学系统接口整合常态化需求，可包装轻量接口服务包切入。"
-    }
-  ],
-  "summary": "本期新入库10条事实(冠新河北审方中心双杀110万+68.3万、陕西华氏智能化药房425万、陕西中医药大学预招标、西京医院废标待重招、三二〇一处方流转、运城中心药房98.64万、郑州维保10.9万、中山一附院广西48万、成飞接口)，累计入库40条。",
-  "collection_meta": {
-    "run_at": "2026-10-12 10:59:35+0800",
-    "lookback_days": 60,
-    "source_fetch_status": [
-      {
-        "id": "gdmede-announcements",
-        "status": "ok",
-        "items": 0,
-        "new_items": 0
-      },
-      {
-        "id": "shaanxi-pharmacy-procurement",
-        "status": "ok",
-        "items": 1,
-        "new_items": 0
-      },
-      {
-        "id": "verified-pharmacy-information-projects",
-        "status": "ok",
-        "items": 0,
-        "new_items": 0
-      },
-      {
-        "id": "verified-hospital-pharmacy-information-maintenance",
-        "status": "ok",
-        "items": 0,
-        "new_items": 0
-      },
-      {
-        "id": "collected-2026-09-14-to-2026-09-21",
-        "status": "ok",
-        "items": 11,
-        "new_items": 0
-      },
-      {
-        "id": "medicom-competitor-2026-09",
-        "status": "ok",
-        "items": 4,
-        "new_items": 0
-      },
-      {
-        "id": "collected-2026-10-05-to-2026-10-12",
-        "status": "ok",
-        "items": 13,
-        "new_items": 13
-      },
-      {
-        "id": "collected-2026-09-21-to-2026-09-28",
-        "status": "ok",
-        "items": 20,
-        "new_items": 0
-      }
-    ],
-    "source_count": 8,
-    "new_item_count": 13,
-    "fresh_item_count": 13,
-    "content_scope": "pharmacy_information_systems_only"
+  {
+   "category": "药学信息化项目 · 贵州·黔东南",
+   "title": "黔东南州中医医院中药饮片采购+智慧中药房建设服务项目（二次）招标公告",
+   "publisher": "中国政府采购网",
+   "region": "贵州·黔东南",
+   "date": "2026-11-27",
+   "source_type": "公开招标公告",
+   "system_scope": "智慧中药房及饮片库房一体化场地建设（含中药饮片采购，服务期三年）",
+   "purchaser": "黔东南苗族侗族自治州中医医院",
+   "budget": "4000万元",
+   "registration_deadline": "2026-12-18（获取文件截止）",
+   "bid_opening_time": "2026-12-18 09:30",
+   "source_domain": "www.ccgp.gov.cn",
+   "source_url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261127_27769116.htm",
+   "url_status": "ok",
+   "sales_insight": "4000万级混合标的由中药供应商主导，软件商可切智慧中药房信息化分包。"
   },
-  "last_collection_at": "2026-09-14 09:18 +0800"
+  {
+   "category": "药学信息化项目 · 宁夏·银川",
+   "title": "北京大学第一医院宁夏妇女儿童医院（宁夏回族自治区妇幼保健院）住院药师监护系统建设项目招标公告",
+   "publisher": "北京大学第一医院宁夏妇女儿童医院官网",
+   "region": "宁夏·银川",
+   "date": "2026-11-26",
+   "source_type": "公开招标公告",
+   "system_scope": "住院药师监护系统建设（合同签订后6个月内交付）",
+   "purchaser": "北京大学第一医院宁夏妇女儿童医院（宁夏回族自治区妇幼保健院）",
+   "budget": "45.33万元",
+   "registration_deadline": "2026-12-03（获取文件截止）",
+   "bid_opening_time": "2026-12-17 09:00",
+   "source_domain": "www.nxfeyy.cn",
+   "source_url": "https://www.nxfeyy.cn/info/3471/37951.htm",
+   "url_status": "ok",
+   "sales_insight": "国家区域医疗中心输出项目落地药学监护新场景，专门面向中小微企业。"
+  },
+  {
+   "category": "药学信息化项目 · 河北·邢台",
+   "title": "公立医院改革与高质量发展提升项目（一期）智慧共享中药房项目招标公告（巨鹿县医院）",
+   "publisher": "中国政府采购网",
+   "region": "河北·邢台",
+   "date": "2026-11-24",
+   "source_type": "公开招标公告",
+   "system_scope": "智能化硬件设备+中医智慧中心药房（智慧系统）采购、安装、调测、培训",
+   "purchaser": "巨鹿县医院",
+   "budget": "97.939万元",
+   "registration_deadline": "2026-12-01（获取文件截止）",
+   "bid_opening_time": "2026-12-17 09:00",
+   "source_domain": "www.ccgp.gov.cn",
+   "source_url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261124_27743026.htm",
+   "url_status": "ok",
+   "sales_insight": "公立医院改革示范资金支持的县域智慧中药房项目，双盲评审降低围标空间。"
+  },
+  {
+   "category": "药学信息化项目 · 陕西·杨凌",
+   "title": "杨凌示范区医院处方前置审核系统竞争性谈判公告",
+   "publisher": "杨凌示范区公共资源交易中心",
+   "region": "陕西·杨凌",
+   "date": "2026-11-23",
+   "source_type": "竞争性谈判公告",
+   "system_scope": "处方前置审核系统（1套，行业应用软件开发服务）",
+   "purchaser": "杨凌示范区医院",
+   "budget": "49万元",
+   "registration_deadline": "2026-11-26（获取文件截止）",
+   "bid_opening_time": "2026-12-01 14:30",
+   "source_domain": "ggzyjyzx.yangling.gov.cn",
+   "source_url": "https://ggzyjyzx.yangling.gov.cn/zfxxgk/fdzdgknr/zfcg/tpgg/2124798123361234946.html",
+   "url_status": "ok",
+   "sales_insight": "陕西省内医院前置审方新建需求，窗口期短，本地化服务响应是竞争关键。"
+  },
+  {
+   "category": "药学信息化项目 · 甘肃·庆阳",
+   "title": "庆阳市全域智慧共享中药房建设项目招标公告",
+   "publisher": "中国政府采购网",
+   "region": "甘肃·庆阳",
+   "date": "2026-11-23",
+   "source_type": "公开招标公告",
+   "system_scope": "全域智慧共享中药房建设（本期采购标的为中医器械设备850万）",
+   "purchaser": "庆城县驿马镇人民政府",
+   "budget": "850万元",
+   "registration_deadline": "2026-11-30（获取文件截止）",
+   "bid_opening_time": "2026-12-14 09:00",
+   "source_domain": "www.ccgp.gov.cn",
+   "source_url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261123_27738598.htm",
+   "url_status": "ok",
+   "sales_insight": "乡镇级全域智慧共享中药房启动，县域中药服务集中化向乡镇下沉。"
+  },
+  {
+   "category": "药学信息化项目 · 浙江·台州",
+   "title": "温岭市中医院医共体审方系统采购项目中标（成交）结果公告（华西康服48.7万元）",
+   "publisher": "中国政府采购网",
+   "region": "浙江·台州",
+   "date": "2026-11-19",
+   "source_type": "中标（成交）结果公告",
+   "system_scope": "医共体审方系统（3家基层卫生院/社区服务中心接入，3个月建设）",
+   "purchaser": "温岭市中医院",
+   "budget": "48.7万元",
+   "registration_deadline": "以原公告为准",
+   "bid_opening_time": "以原公告为准",
+   "source_domain": "www.ccgp.gov.cn",
+   "source_url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261119_27715839.htm",
+   "url_status": "ok",
+   "sales_insight": "县域医共体审方以中医院为枢纽接入基层，审方下沉持续放量。"
+  },
+  {
+   "category": "药学信息化项目 · 陕西·商洛",
+   "title": "镇安县医院中心（云）药房和集中审方中心信息系统采购项目结果公告（首次采购废标）",
+   "publisher": "中国政府采购网",
+   "region": "陕西·商洛",
+   "date": "2026-10-30",
+   "source_type": "中标（成交）结果公告（废标）",
+   "system_scope": "中心（云）药房和集中审方中心信息系统（废标：有效供应商不足三家）",
+   "purchaser": "镇安县医院",
+   "budget": "178.3383万元（预算，废标）",
+   "registration_deadline": "以原公告为准",
+   "bid_opening_time": "以原公告为准",
+   "source_domain": "www.ccgp.gov.cn",
+   "source_url": "http://www.ccgp.gov.cn/cggg/dfgg/qtgg/202610/t20261030_27594286.htm",
+   "url_status": "ok",
+   "sales_insight": "首次废标后二次招标已开标，陕西县域云药房+审方双中心需求刚性。"
+  }
+ ],
+ "opportunity_actions": [
+  {
+   "priority": "P0",
+   "title": "杨凌审方项目12-01开标",
+   "detail": "杨凌示范区医院处方前置审核系统49万元竞争性谈判，12月1日14:30开启，专门面向中小企业；陕西省内同级别医院前置审方需求窗口期短，建议本地伙伴尽快跟进。"
+  },
+  {
+   "priority": "P0",
+   "title": "镇安二次招标结果跟踪",
+   "detail": "镇安县医院云药房+集中审方项目（预算178.3383万元）首次废标后二次招标已于11月24日开标；截至本期发布官方中标结果尚未在ccgp可检索，建议持续跟踪结果公告与同类县域双中心项目复制机会。"
+  },
+  {
+   "priority": "P1",
+   "title": "美康维保低价策略预警",
+   "detail": "美康11月以3.45万元中标乌鲁木齐市中医医院合理用药系统维保，此前还以2.4万元中标蒲城县医院同类维保；存量系统维保续约报价极低，第三方竞标维保单需防美康低价锁客。"
+  },
+  {
+   "priority": "P1",
+   "title": "医共体审方下沉县域",
+   "detail": "温岭市中医院48.7万元医共体审方（3家基层机构接入）与镇安双中心项目均显示审方向县域医共体延伸，中医院牵头型医共体是新放量点。"
+  },
+  {
+   "priority": "P2",
+   "title": "智慧中药房县域全域扩散",
+   "detail": "黔东南4000万元（饮片+智慧中药房）、庆阳850万元、巨鹿97.939万元三单接连挂网，智慧中药房建设从医院级向县域/全域级扩散，软件商可切信息化分包。"
+  },
+  {
+   "priority": "P2",
+   "title": "药学监护新场景",
+   "detail": "北大一院宁夏妇女儿童医院住院药师监护系统45.33万元（12月17日开标）是本期唯一药学监护类新场景，关注国家区域医疗中心输出项目的药学服务软件预算。"
+  }
+ ],
+ "collection_meta": {
+  "collected_at": "2026-11-30 09:00",
+  "lookback_days": 60,
+  "new_item_count": 8,
+  "fresh_item_count": 6,
+  "content_scope": "pharmacy_information_systems_only",
+  "source_domains": [
+   "www.ccgp.gov.cn",
+   "ggzyjyzx.yangling.gov.cn",
+   "www.nxfeyy.cn"
+  ],
+  "source_status": {
+   "ccgp.gov.cn": "搜索接口限流，改用搜索引擎定位+本机直连详情页核验（带UA）",
+   "ggzyjyzx.yangling.gov.cn": "直连正常",
+   "ccgp-shaanxi.gov.cn": "检索命中杨凌公告转载于杨凌公共资源交易中心官网；sxggzyjy.cn匿名页无检索入口",
+   "nxfeyy.cn": "直连正常"
+  }
+ }
 }
