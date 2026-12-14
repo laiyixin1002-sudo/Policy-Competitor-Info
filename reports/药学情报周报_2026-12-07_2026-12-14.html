@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>药学情报周报_2026-12-07_2026-12-14</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef6f7;
+      --panel: #ffffff;
+      --ink: #17202a;
+      --muted: #647382;
+      --line: #dce7eb;
+      --accent: #0f6f7c;
+      --accent-strong: #064c59;
+      --accent-soft: #e6f5f7;
+      --amber: #a56500;
+      --amber-soft: #fff4dc;
+      --green: #2f6f4e;
+      --green-soft: #edf7f0;
+    }
+    * { box-sizing: border-box; }
+    h1, h2, h3, h4, p, span, strong, a, li { overflow-wrap: anywhere; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 0 0, rgba(15, 111, 124, .2), transparent 34%),
+        linear-gradient(180deg, #e5f5f6 0, var(--bg) 280px, #f7fafb 100%);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    .wrap {
+      width: min(1120px, calc(100vw - 24px));
+      margin: 0 auto;
+      padding: 16px 0 48px;
+      overflow: hidden;
+    }
+    .hero-panel {
+      margin: 8px 0 20px;
+      border: 1px solid rgba(15, 111, 124, .18);
+      border-radius: 18px;
+      padding: 16px;
+      background: linear-gradient(145deg, rgba(255,255,255,.97), rgba(231,245,247,.92));
+      box-shadow: 0 18px 44px rgba(25, 76, 92, .14);
+      min-width: 0;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(25px, 6vw, 38px);
+      line-height: 1.16;
+      letter-spacing: 0;
+    }
+    .lead {
+      margin: 0 0 12px;
+      color: #33414f;
+      font-size: 15px;
+    }
+    .meta, .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-width: 0;
+      max-width: 100%;
+      min-height: 28px;
+      padding: 4px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,.82);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .share-box {
+      display: grid;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid #bedce2;
+      background: rgba(255, 255, 255, .84);
+    }
+    .share-box strong {
+      color: var(--accent-strong);
+      font-size: 14px;
+    }
+    .share-box a {
+      color: var(--accent);
+      font-size: 13px;
+      text-decoration: none;
+      line-height: 1.4;
+    }
+    .toc {
+      margin-top: 14px;
+    }
+    .toc a {
+      flex: 0 0 auto;
+      min-width: 0;
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid #bedce2;
+      background: rgba(255,255,255,.78);
+      border-radius: 999px;
+      padding: 7px 11px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .float-nav {
+      position: fixed;
+      z-index: 20;
+      right: 8px;
+      top: 35%;
+      display: grid;
+      gap: 6px;
+    }
+    .float-nav a {
+      width: 44px;
+      min-height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      color: #fff;
+      background: rgba(6, 76, 89, .92);
+      box-shadow: 0 10px 24px rgba(6, 76, 89, .2);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .section-title {
+      margin: 24px 0 12px;
+      font-size: 19px;
+      letter-spacing: 0;
+    }
+    .highlights {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      counter-reset: item;
+    }
+    .highlights li {
+      counter-increment: item;
+      background: rgba(255,255,255,.95);
+      border: 1px solid rgba(15, 111, 124, .16);
+      border-radius: 14px;
+      padding: 11px 12px 11px 42px;
+      position: relative;
+      box-shadow: 0 10px 28px rgba(25, 76, 92, .07);
+    }
+    .highlights li::before {
+      content: counter(item);
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .procurement-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255,255,255,.96);
+      box-shadow: 0 10px 26px rgba(28, 73, 89, .07);
+    }
+    .procurement-table {
+      width: 100%;
+      min-width: 970px;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .procurement-table th, .procurement-table td {
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    .procurement-table th {
+      background: #e8f5f7;
+      color: var(--accent-strong);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .procurement-table tr:last-child td { border-bottom: 0; }
+    .procurement-table a { color: var(--accent); font-weight: 700; }
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .action {
+      background: rgba(255,255,255,.96);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: 0 10px 26px rgba(28, 73, 89, .07);
+    }
+    .priority {
+      display: inline-flex;
+      margin-bottom: 8px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .action h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .action p {
+      margin: 0;
+      color: #405060;
+      font-size: 14px;
+    }
+    .empty {
+      background: var(--panel);
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 560px) {
+      .wrap {
+        width: calc(100vw - 24px);
+        padding: 12px 0 34px;
+      }
+      .actions { grid-template-columns: 1fr; }
+      .hero-panel { border-radius: 16px; }
+      .meta {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+      .pill {
+        width: 100%;
+        justify-content: flex-start;
+        white-space: normal;
+      }
+      .toc {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .toc a {
+        width: 100%;
+        text-align: center;
+      }
+      .float-nav {
+        right: 8px;
+        left: auto;
+        top: 52%;
+        bottom: auto;
+        transform: none;
+        grid-template-columns: 1fr;
+        width: 44px;
+        padding: 0;
+        border-radius: 0;
+        background: transparent;
+        backdrop-filter: blur(12px);
+        box-shadow: none;
+      }
+      .float-nav a {
+        width: 44px;
+        min-height: 38px;
+        border-radius: 13px 0 0 13px;
+      }
+      footer { padding-bottom: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero-panel">
+      <h1>药学政策与竞品动向周报</h1>
+      <p class="lead">本期统计区间 2026-12-07 至 2026-12-14；内容由官方来源采集，回溯 60 天，新增入库 16 条药学信息化项目，已屏蔽纯药品采购内容。</p>
+      <div class="meta">
+        <span class="pill">周报 + 统计区间 2026-12-07 ~ 2026-12-14</span>
+        <span class="pill">出报时间 2026-12-14 09:00</span>
+        <span class="pill">手机速读</span>
+      </div>
+      <div class="share-box">
+        <strong>药学政策与竞品动向周报（2026-12-07 ~ 2026-12-14）</strong>
+        <a href="https://laiyixin1002-sudo.github.io/Policy-Competitor-Info/reports/%E8%8D%AF%E5%AD%A6%E6%83%85%E6%8A%A5%E5%91%A8%E6%8A%A5_2026-12-07_2026-12-14.html">https://laiyixin1002-sudo.github.io/Policy-Competitor-Info/reports/%E8%8D%AF%E5%AD%A6%E6%83%85%E6%8A%A5%E5%91%A8%E6%8A%A5_2026-12-07_2026-12-14.html</a>
+      </div>
+      <nav class="toc" aria-label="目录">
+        <a href="#highlights">要点</a>
+        <a href="#regional-procurements">招标动态</a>
+        <a href="#actions">动作</a>
+      </nav>
+    </header>
+
+    <nav class="float-nav" aria-label="浮动快速目录">
+      <a href="#highlights">要点</a>
+      <a href="#regional-procurements">招标</a>
+      <a href="#actions">动作</a>
+    </nav>
+
+    <section id="highlights">
+      <h2 class="section-title">本周要点速览</h2>
+      <ol class="highlights">
+        <li>本期核验 11 个官方来源域名、16 条官方详情页，识别 16 条此前未入库的药学信息化项目动态。</li>
+        <li>陕西省本期检索到 3 条：西安医学院第二附属医院智慧药学采购意向、省第二人民医院药品安全管理系统合同、省康复医院药品溯源谈判（后暂停）；神木市医院药学决策维保、西安宝石花住院药学监护谈判仅见聚合站转载、无官方详情页，均未入库。</li>
+        <li>竞品动态：四川美康新增甘孜州医联体双中心389.5万元大单与枣庄9.9万元单一来源；杭州逸曜中标杭州市第一人民医院集采报量系统1.2万元。</li>
+        <li>2026-12-09：兰溪市人民医院医共体县域审方中心建设项目中标（成交）结果公告（中国电信金华分公司75万元）</li>
+        <li>2026-12-09：赤峰市肿瘤医院合理用药管理系统与网络安全及杀毒软件病毒库升级服务采购项目结果公告</li>
+        <li>2026-12-08：枣庄市中医医院合理用药信息支持系统项目单一来源成交（结果）公示（四川美康9.9万元）</li>
+        <li>2026-12-07：西安医学院第二附属医院智慧药学系统项目采购意向（预算100万元）</li>
+        <li>2026-12-03：甘孜州医联体区域“双中心”建设项目中标（成交）结果公告（四川美康389.5万元）</li>
+      </ol>
+    </section>
+
+    <section id="regional-procurements">
+      <h2 class="section-title">区域药学系统招标、挂网与预采购</h2>
+      <div class="procurement-table-wrap">
+        <table class="procurement-table">
+          <thead>
+            <tr>
+              <th>区域</th><th>阶段</th><th>招标/采购单位</th><th>项目名称</th><th>涉及产品/模块</th>
+              <th>预算</th><th>报名截止</th><th>开标/解密时间</th><th>出处 URL / 核验级别</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>浙江·兰溪</td>
+              <td>中标（成交）结果公告</td>
+              <td>兰溪市人民医院</td>
+              <td>兰溪市人民医院医共体县域审方中心建设项目中标（成交）结果公告（中国电信金华分公司75万元）</td>
+              <td>县域审方中心（医共体审方平台建设）</td>
+              <td>75万元（中标金额）</td>
+              <td>以原公告为准</td>
+              <td>以原公告为准</td>
+              <td>官方项目公告<br><a href="http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261209_27847929.htm" target="_blank" rel="noopener">中国政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>内蒙古·赤峰</td>
+              <td>竞争性谈判结果公告</td>
+              <td>赤峰市肿瘤医院</td>
+              <td>赤峰市肿瘤医院合理用药管理系统与网络安全及杀毒软件病毒库升级服务采购项目结果公告（包1：赤峰金百联商贸8.75万元/年）</td>
+              <td>合理用药管理系统（3年服务期、合同一年一签）</td>
+              <td>9万元/年（包1限价）；中标8.75万元/年</td>
+              <td>以原公告为准</td>
+              <td>2026-12-08 开标</td>
+              <td>官方项目公告<br><a href="http://www.cfxydefsyy.com/Html/News/Articles/5897.html" target="_blank" rel="noopener">赤峰市肿瘤医院官网</a></td>
+            </tr>
+            <tr>
+              <td>美康·单一来源</td>
+              <td>单一来源成交（结果）公示</td>
+              <td>枣庄市中医医院</td>
+              <td>北京中医药大学东方医院枣庄医院（枣庄市中医医院）合理用药信息支持系统项目单一来源成交（结果）公示（四川美康9.9万元）</td>
+              <td>合理用药信息支持系统</td>
+              <td>9.9万元（成交价格）</td>
+              <td>以原公告为准</td>
+              <td>2026-12-08</td>
+              <td>官方项目公告<br><a href="https://www.bzyzzyy.cn/news-text-list.html?childId=1188910335957159936&amp;id=1188910241484656640" target="_blank" rel="noopener">北京中医药大学东方医院枣庄医院官网</a></td>
+            </tr>
+            <tr>
+              <td>陕西·西安</td>
+              <td>暂停公告（竞争性谈判项目暂停）</td>
+              <td>陕西省康复医院</td>
+              <td>陕西省康复医院药品溯源管理系统项目暂停公告（预算42万元谈判项目暂停）</td>
+              <td>药品溯源管理系统</td>
+              <td>42万元</td>
+              <td>原定2026-12-08 17:30（文件获取，已暂停）</td>
+              <td>原定2026-12-09 14:30（响应截止，已暂停）</td>
+              <td>官方项目公告<br><a href="http://www.ccgp.gov.cn/cggg/dfgg/fblbgg/202612/t20261208_27839867.htm" target="_blank" rel="noopener">中国政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>陕西·西安</td>
+              <td>采购意向</td>
+              <td>西安医学院第二附属医院</td>
+              <td>西安医学院第二附属医院智慧药学系统项目采购意向（预算100万元，预计2027年01月采购）</td>
+              <td>智慧药学系统（前置审方、处方点评、合理用药、药学监护等模块，对接HIS/EMR）</td>
+              <td>100万元</td>
+              <td>以原公告为准</td>
+              <td>预计采购时间 2027年01月</td>
+              <td>官方项目公告<br><a href="http://www.ccgp-shaanxi.gov.cn/freecms/site/shaanxi/ggxx/info/2026/8a69c5c1a245eaef01a24fc2e7a261a2.html" target="_blank" rel="noopener">陕西省政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>广东·汕头</td>
+              <td>公开询比中标结果公告</td>
+              <td>汕头大学医学院第二附属医院</td>
+              <td>汕头大学医学院第二附属医院麻醉临床系统的药品处方管理子系统及云密钥电子签名改造项目中标结果公告（苏州麦迪斯顿11万元）</td>
+              <td>麻醉临床系统的药品处方管理子系统及云密钥电子签名改造</td>
+              <td>11万元（成交金额）</td>
+              <td>以原公告为准</td>
+              <td>以原公告为准</td>
+              <td>官方项目公告<br><a href="https://www.gdebidding.com/zbjggg/214610.jhtml" target="_blank" rel="noopener">广东省机电设备招标中心有限公司</a></td>
+            </tr>
+            <tr>
+              <td>山西·夏县</td>
+              <td>竞争性磋商公告</td>
+              <td>夏县医疗集团</td>
+              <td>夏县医疗集团区域审方中心信息化建设项目竞争性磋商公告（预算58.9691万元）</td>
+              <td>区域审方中心信息化建设</td>
+              <td>58.9691万元</td>
+              <td>2026-12-15（文件获取截止）</td>
+              <td>2026-12-18 15:00</td>
+              <td>官方项目公告<br><a href="http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261207_27831699.htm" target="_blank" rel="noopener">中国政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>陕西·西安</td>
+              <td>政府采购合同公告</td>
+              <td>陕西省第二人民医院</td>
+              <td>省第二人民医院医疗卫生机构能力提升项目-护理服务延伸中心发展建设项目（药品安全管理系统）政府采购合同公告（南京易联阳光23.98万元）</td>
+              <td>药品安全管理系统</td>
+              <td>23.98万元（合同金额）</td>
+              <td>以原公告为准</td>
+              <td>以原公告为准</td>
+              <td>官方项目公告<br><a href="http://www.ccgp-shaanxi.gov.cn/freecms/site/shaanxi/ggxx/info/2026/8a69c222a154b92201a24faca1fa543a.html" target="_blank" rel="noopener">陕西省政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>河北·献县</td>
+              <td>公开招标公告</td>
+              <td>献县人民医院</td>
+              <td>献县人民医院审方中心系统采购项目公开招标公告（预算70万元）</td>
+              <td>审方中心系统（构建区域一体化合理用药管理平台）</td>
+              <td>70万元</td>
+              <td>2026-12-11（文件获取截止）</td>
+              <td>2026-12-28 09:00</td>
+              <td>官方项目公告<br><a href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261204_27814583.htm" target="_blank" rel="noopener">中国政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>美康·中标动态</td>
+              <td>竞争性磋商中标（成交）结果公告</td>
+              <td>甘孜藏族自治州医疗事故技术鉴定和卫生信息中心</td>
+              <td>甘孜州医联体区域“双中心”（集中（云）审方中心、集中（云）药房）建设项目中标（成交）结果公告（四川美康389.5万元）</td>
+              <td>集中（云）审方中心、集中（云）药房建设（行业应用软件开发）</td>
+              <td>420万元（磋商预算）；中标389.5万元</td>
+              <td>以原公告为准</td>
+              <td>以原公告为准</td>
+              <td>官方项目公告<br><a href="https://www.scbid.com/bx/detail/9048754283_12831187.html" target="_blank" rel="noopener">四川招投标网（四川省招投标公共服务平台）</a></td>
+            </tr>
+            <tr>
+              <td>重庆·巴南</td>
+              <td>竞争性比选结果公告</td>
+              <td>重庆市巴南区人民医院</td>
+              <td>重庆市巴南区人民医院一体化药学综合服务系统结果公告（成都远夏39.2万元）</td>
+              <td>一体化药学综合服务系统（应用软件开发服务）</td>
+              <td>39.8万元（总限价）；成交39.2万元</td>
+              <td>以原公告为准</td>
+              <td>以原公告为准</td>
+              <td>官方项目公告<br><a href="https://bid.webtrn.cn/tender/6b10d12d51038bb27533a92f" target="_blank" rel="noopener">行采家（医院采购服务平台）</a></td>
+            </tr>
+            <tr>
+              <td>浙江·湖州</td>
+              <td>院内谈判结果公示</td>
+              <td>湖州市第三人民医院</td>
+              <td>湖州市第三人民医院合理用药和审方系统维保等项目院内谈判结果公示（杭州逸遥中标）</td>
+              <td>合理用药和审方系统维保（服务期1年）</td>
+              <td>4万元（谈判预算）</td>
+              <td>以原公告为准</td>
+              <td>2026-12-03 谈判评审</td>
+              <td>官方项目公告<br><a href="https://hzsdsrmyy.cn/hzssy/front/view-22-2458.html" target="_blank" rel="noopener">湖州市第三人民医院官网</a></td>
+            </tr>
+            <tr>
+              <td>逸曜·中标动态</td>
+              <td>院内招标中标（成交）结果公告</td>
+              <td>杭州市第一人民医院</td>
+              <td>杭州市第一人民医院集采报量系统项目（重新招标）的中标（成交）结果公告（杭州逸曜1.2万元）</td>
+              <td>集采报量系统（应用软件）</td>
+              <td>1.2万元（中标金额）</td>
+              <td>以原公告为准</td>
+              <td>2026-12-02 开标</td>
+              <td>官方项目公告<br><a href="https://www.hz-hospital.com/content/details/id/230177" target="_blank" rel="noopener">杭州市第一人民医院官网</a></td>
+            </tr>
+            <tr>
+              <td>河北·廊坊</td>
+              <td>竞争性磋商公告</td>
+              <td>廊坊市中医医院</td>
+              <td>廊坊市中医医院智慧中药房建设项目竞争性磋商公告（预算369.0269万元）</td>
+              <td>智慧中药房建设（总工期120天）</td>
+              <td>369.0269万元</td>
+              <td>2026-12-04（文件获取截止）</td>
+              <td>2026-12-11 09:00</td>
+              <td>官方项目公告<br><a href="http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202611/t20261127_27767006.htm" target="_blank" rel="noopener">中国政府采购网</a></td>
+            </tr>
+            <tr>
+              <td>福建·三明</td>
+              <td>公开招标公告（更正一次）</td>
+              <td>三明市中医院</td>
+              <td>三明市中医院前置审方管理系统公开招标公告（[350427]HJZB[GK]2026001，预算220万元）</td>
+              <td>前置审方管理系统</td>
+              <td>220万元（最高限价187.6万元）</td>
+              <td>2026-12-03（更正后文件获取截止）</td>
+              <td>2026-12-17 09:00（更正后开标）</td>
+              <td>官方项目公告<br><a href="http://www.smhjzb.com/NewsShow.asp?ArticleID=3002&amp;ClassID=4" target="_blank" rel="noopener">三明华建招标代理有限公司</a></td>
+            </tr>
+            <tr>
+              <td>内蒙古·呼和浩特</td>
+              <td>公开招标（二次）中标结果公告</td>
+              <td>内蒙古自治区中医医院</td>
+              <td>内蒙古自治区中医医院药学・人事・云胶片综合信息化项目（二次）中标结果公告（内蒙古万树智能27万元）</td>
+              <td>住院药学监护系统（包1）</td>
+              <td>28万元（预算）；中标27万元</td>
+              <td>以原公告为准</td>
+              <td>2026-11-05 14:30 开标</td>
+              <td>官方项目公告<br><a href="http://www.nmgzyyy.cn/yydt/info_22237.html" target="_blank" rel="noopener">内蒙古自治区中医医院官网</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="actions">
+      <h2 class="section-title">售前机会与建议</h2>
+      <div class="actions">
+        <article class="action">
+          <span class="priority">P0</span>
+          <h3>县域审方组队竞标</h3>
+          <p>兰溪、献县、夏县同周释放县域审方项目，兰溪由中国电信金华分公司75万元中标；建议联合运营商与本地集成商组队，抢占区县医共体信息化预算包。</p>
+        </article>
+        <article class="action">
+          <span class="priority">P1</span>
+          <h3>盯防美康维保与单一来源</h3>
+          <p>美康本周新增甘孜双中心389.5万元与枣庄单一来源9.9万元，存量维保多以单一来源续锁；新厂商以替换加数据迁移方案切入，并留意公示期异议窗口。</p>
+        </article>
+        <article class="action">
+          <span class="priority">P1</span>
+          <h3>采购意向期提前介入</h3>
+          <p>西安医学院第二附属医院智慧药学100万元意向、廊坊智慧中药房369万元磋商均处采购早期；文件获取截止前完成参数引导，HIS/EMR对接能力是硬门槛。</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      数据流：结构化事实表 weekly_report.json → HTML 渲染。URL 无法访问或命中禁用域名的信息不进入本页。
+    </footer>
+  </main>
+</body>
+</html>
